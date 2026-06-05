@@ -1,0 +1,96 @@
+:root {
+    --bg-color: #f0f2f9;
+    --card-bg: #ffffff;
+    --primary-color: #6c5ce7;
+    --text-color: #2d3436;
+    --accent-color: #ff7675;
+}
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: var(--bg-color);
+    color: var(--text-color);
+    margin: 0;
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+}
+.dashboard-container {
+    max-width: 900px;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+.card {
+    background: var(--card-bg);
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+}
+.header-card {
+    text-align: center;
+    background: linear-gradient(135deg, #a29bfe, var(--primary-color));
+    color: white;
+}
+#clock { font-size: 3rem; margin: 0; }
+#user-name { border-bottom: 2px dashed white; cursor: pointer; }
+.main-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+@media (max-width: 600px) {
+    .main-grid { grid-template-columns: 1fr; }
+}
+.input-group {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 15px;
+}
+input, button {
+    padding: 8px 12px;
+    border-radius: 6px;
+    border: 1px solid #dfe6e9;
+}
+button {
+    background-color: var(--primary-color);
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+button:hover { opacity: 0.9; }
+#timer-display {
+    font-size: 2.5rem;
+    font-weight: bold;
+    text-align: center;
+    margin: 15px 0;
+}
+.timer-controls, .timer-settings {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-top: 10px;
+}
+ul { list-style: none; padding: 0; }
+li {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 8px;
+    border-bottom: 1px solid #eee;
+}
+.completed { text-decoration: line-through; color: #b2bec3; }
+.links-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 15px;
+}
+.link-btn {
+    background: #e0e0ff;
+    color: var(--primary-color);
+    padding: 10px 15px;
+    text-decoration: none;
+    border-radius: 20px;
+    font-weight: bold;
+}
